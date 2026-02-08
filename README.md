@@ -2,6 +2,7 @@
 
 [![Language](https://img.shields.io/badge/Language-C++/QT-green?logo=github&logoColor=white)](https://github.com/410659962/imu-serial-acquisition)
 [![Platform](https://img.shields.io/badge/Platform-Windows-green?logo=github&logoColor=white)](https://github.com/410659962/imu-serial-acquisition)
+
 一款基于 Qt 的串口上位机程序，用于实时采集、可视化展示和存储MIMU Array的数据。
 
 ## 📌 Overview
@@ -132,3 +133,4 @@ axisYGyro->setRange(-250, 250);   // Gyroscope range (dps)
 ## 📬 支持与贡献
 
 - 除了开启多线程之外，请告知是否还有其他性能优化策略可供使用。
+
