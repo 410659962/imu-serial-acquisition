@@ -26,10 +26,12 @@ CONFIG += c++11
 
 SOURCES += \
         main.cpp \
-        mainwindow.cpp
+        mainwindow.cpp \
+        serialworker.cpp
 
 HEADERS += \
-        mainwindow.h
+        mainwindow.h \
+        serialworker.h
 
 FORMS += \
         mainwindow.ui

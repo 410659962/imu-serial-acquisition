@@ -181,7 +181,7 @@
         <widget class="QFrame" name="frame_3">
          <property name="maximumSize">
           <size>
-           <width>250</width>
+           <width>450</width>
            <height>16777215</height>
           </size>
          </property>
@@ -204,9 +204,15 @@
           </item>
           <item>
            <widget class="QTextEdit" name="save_total_times">
+            <property name="minimumSize">
+             <size>
+              <width>45</width>
+              <height>0</height>
+             </size>
+            </property>
             <property name="maximumSize">
              <size>
-              <width>60</width>
+              <width>90</width>
               <height>22</height>
              </size>
             </property>
@@ -216,6 +222,13 @@
            <widget class="QLabel" name="label_3">
             <property name="text">
              <string>s</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="checkBox_longtime">
+            <property name="text">
+             <string>长时采集</string>
             </property>
            </widget>
           </item>
